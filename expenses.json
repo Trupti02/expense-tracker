@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-11-25",
+        "amount": 25.0,
+        "category": "Food",
+        "note": ""
+    },
+    {
+        "date": "2026-11-25",
+        "amount": 250.0,
+        "category": "Food",
+        "note": "Lunch"
+    }
+]
